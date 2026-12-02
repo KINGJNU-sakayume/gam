@@ -1,124 +1,124 @@
 {
- "generatedAt": "2026-12-01T10:05:18+00:00",
+ "generatedAt": "2026-12-02T04:21:40+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
    "ok": true,
    "source": "yahoo",
    "rows": 2447,
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "id": "IX:KOSDAQ",
    "ok": true,
    "source": "yahoo",
    "rows": 2447,
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "id": "IX:SPX",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "id": "IX:NDX",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "id": "FX:USDKRW",
    "ok": true,
    "source": "yahoo",
    "rows": 2601,
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "id": "KR:005930",
    "ok": true,
    "source": "yahoo",
    "rows": 2446,
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "id": "KR:000660",
    "ok": true,
    "source": "yahoo",
    "rows": 2446,
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "id": "KR:207940",
    "ok": true,
    "source": "yahoo",
    "rows": 2446,
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "id": "KR:012450",
    "ok": true,
    "source": "yahoo",
    "rows": 2446,
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "id": "US:NVDA",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "id": "US:META",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "id": "US:TSLA",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "id": "US:SPCX",
    "ok": true,
    "source": "yahoo",
-   "rows": 118,
-   "asOf": "2026-11-30"
+   "rows": 119,
+   "asOf": "2026-12-01"
   },
   {
    "id": "US:GOOGL",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "id": "US:AMD",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   },
   {
    "id": "US:SPOT",
    "ok": true,
    "source": "yahoo",
-   "rows": 2178,
-   "asOf": "2026-11-30"
+   "rows": 2179,
+   "asOf": "2026-12-01"
   },
   {
    "id": "US:PANW",
    "ok": true,
    "source": "yahoo",
    "rows": 2512,
-   "asOf": "2026-11-30"
+   "asOf": "2026-12-01"
   }
  ]
 }
