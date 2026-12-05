@@ -2,9 +2,9 @@
  "asOf": {
   "KR": "2026-12-04",
   "US": "2026-12-04",
-  "FX": "2026-12-04"
+  "FX": "2026-12-05"
  },
- "generatedAt": "2026-12-05T02:59:04+00:00",
+ "generatedAt": "2026-12-05T09:26:28+00:00",
  "sample": false,
  "cards": [
   {
@@ -97,7 +97,7 @@
    },
    "rsi14": 44.7,
    "atrPct": 0.0179,
-   "volRatio20": 0.58,
+   "volRatio20": 0.92,
    "from52wHigh": -0.0698,
    "from52wLow": 0.1552,
    "pattern": {
@@ -135,7 +135,7 @@
    },
    "rsi14": 44.4,
    "atrPct": 0.026,
-   "volRatio20": 0.77,
+   "volRatio20": 0.89,
    "from52wHigh": -0.1275,
    "from52wLow": 0.169,
    "pattern": {
@@ -161,42 +161,40 @@
   },
   {
    "id": "FX:USDKRW",
-   "date": "2026-12-04",
-   "close": 1316.39,
-   "chg1d": -0.0069,
-   "chg5d": -0.0202,
-   "chg20d": -0.0295,
+   "date": "2026-12-05",
+   "close": 1322.7,
+   "chg1d": 0.0048,
+   "chg5d": -0.0066,
+   "chg20d": -0.0294,
    "sma": {
-    "20": 1336.2495,
-    "60": 1342.6608,
-    "120": 1394.4068
+    "20": 1334.2495,
+    "60": 1342.2952,
+    "120": 1392.6682
    },
-   "rsi14": 36.0,
-   "atrPct": 0.0096,
+   "rsi14": 41.4,
+   "atrPct": 0.0092,
    "volRatio20": null,
-   "from52wHigh": -0.1709,
-   "from52wLow": 0.0026,
+   "from52wHigh": -0.1669,
+   "from52wLow": 0.0074,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
-    "upShare": 0.7,
-    "median": 0.0082,
-    "p10": -0.0138,
+    "upShare": 0.7333,
+    "median": 0.0068,
+    "p10": -0.004,
     "p90": 0.0347
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.5651,
-    "median": 0.0033,
+    "upShare": 0.5643,
+    "median": 0.0032,
     "p10": -0.0338,
     "p90": 0.0333
    },
-   "flags": [
-    "new-52w-low"
-   ],
-   "history": 2602,
+   "flags": [],
+   "history": 2603,
    "kind": "index"
   },
   {
