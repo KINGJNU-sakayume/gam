@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-11T00:02:11+00:00",
+ "generatedAt": "2026-12-11T11:00:48+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-09"
+   "rows": 2448,
+   "asOf": "2026-12-11"
   },
   {
    "id": "IX:KOSDAQ",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-09"
+   "rows": 2448,
+   "asOf": "2026-12-11"
   },
   {
    "id": "IX:SPX",
@@ -40,29 +40,29 @@
    "id": "KR:005930",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-10"
+   "rows": 2447,
+   "asOf": "2026-12-11"
   },
   {
    "id": "KR:000660",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-10"
+   "rows": 2447,
+   "asOf": "2026-12-11"
   },
   {
    "id": "KR:207940",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-10"
+   "rows": 2447,
+   "asOf": "2026-12-11"
   },
   {
    "id": "KR:012450",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-10"
+   "rows": 2447,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:NVDA",
