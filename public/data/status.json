@@ -1,33 +1,35 @@
 {
- "generatedAt": "2026-12-11T11:00:48+00:00",
+ "generatedAt": "2026-12-12T00:26:35+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
    "ok": true,
    "source": "yahoo",
-   "rows": 2448,
-   "asOf": "2026-12-11"
+   "rows": 2447,
+   "asOf": "2026-12-10",
+   "droppedTail": "2026-12-11"
   },
   {
    "id": "IX:KOSDAQ",
    "ok": true,
    "source": "yahoo",
-   "rows": 2448,
-   "asOf": "2026-12-11"
+   "rows": 2447,
+   "asOf": "2026-12-10",
+   "droppedTail": "2026-12-11"
   },
   {
    "id": "IX:SPX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   },
   {
    "id": "IX:NDX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   },
   {
    "id": "FX:USDKRW",
@@ -68,57 +70,57 @@
    "id": "US:NVDA",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:META",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:TSLA",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:SPCX",
    "ok": true,
    "source": "yahoo",
-   "rows": 126,
-   "asOf": "2026-12-10"
+   "rows": 127,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:GOOGL",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:AMD",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:SPOT",
    "ok": true,
    "source": "yahoo",
-   "rows": 2186,
-   "asOf": "2026-12-10"
+   "rows": 2187,
+   "asOf": "2026-12-11"
   },
   {
    "id": "US:PANW",
    "ok": true,
    "source": "yahoo",
-   "rows": 2513,
-   "asOf": "2026-12-10"
+   "rows": 2514,
+   "asOf": "2026-12-11"
   }
  ]
 }
