@@ -1,33 +1,35 @@
 {
- "generatedAt": "2026-12-15T03:32:32+00:00",
+ "generatedAt": "2026-12-15T15:34:30+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
    "ok": true,
    "source": "yahoo",
-   "rows": 2447,
-   "asOf": "2026-12-15"
+   "rows": 2446,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "IX:KOSDAQ",
    "ok": true,
    "source": "yahoo",
-   "rows": 2447,
-   "asOf": "2026-12-15"
+   "rows": 2446,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "IX:SPX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   },
   {
    "id": "IX:NDX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   },
   {
    "id": "FX:USDKRW",
@@ -40,85 +42,89 @@
    "id": "KR:005930",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-15"
+   "rows": 2445,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "KR:000660",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-15"
+   "rows": 2445,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "KR:207940",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-15"
+   "rows": 2445,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "KR:012450",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
-   "asOf": "2026-12-15"
+   "rows": 2445,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "US:NVDA",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   },
   {
    "id": "US:META",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   },
   {
    "id": "US:TSLA",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   },
   {
    "id": "US:SPCX",
    "ok": true,
    "source": "yahoo",
-   "rows": 128,
-   "asOf": "2026-12-14"
+   "rows": 129,
+   "asOf": "2026-12-15"
   },
   {
    "id": "US:GOOGL",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   },
   {
    "id": "US:AMD",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   },
   {
    "id": "US:SPOT",
    "ok": true,
    "source": "yahoo",
-   "rows": 2188,
-   "asOf": "2026-12-14"
+   "rows": 2189,
+   "asOf": "2026-12-15"
   },
   {
    "id": "US:PANW",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-14"
+   "rows": 2513,
+   "asOf": "2026-12-15"
   }
  ]
 }
