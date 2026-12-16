@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T02:55:21+00:00",
+ "generatedAt": "2026-12-16T09:34:28+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
@@ -19,15 +19,17 @@
    "id": "IX:SPX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-15"
+   "rows": 2511,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "IX:NDX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-15"
+   "rows": 2511,
+   "asOf": "2026-12-14",
+   "droppedTail": "2026-12-15"
   },
   {
    "id": "FX:USDKRW",
