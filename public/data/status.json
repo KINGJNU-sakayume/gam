@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-18T00:53:39+00:00",
+ "generatedAt": "2026-12-18T13:48:00+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
    "ok": true,
    "source": "yahoo",
-   "rows": 2447,
+   "rows": 2448,
    "asOf": "2026-12-18"
   },
   {
    "id": "IX:KOSDAQ",
    "ok": true,
    "source": "yahoo",
-   "rows": 2447,
+   "rows": 2448,
    "asOf": "2026-12-18"
   },
   {
