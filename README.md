@@ -11,6 +11,15 @@
 
 주소: `https://kingjnu-sakayume.github.io/gam/` (아래 처음 설정 후)
 
+## 시작 안내 · Quick start
+
+블라인드 리플레이에서 하루씩 진행하며 매수·매도 판단을 남겨 보세요. 마지막에 종목과 날짜를 공개하는 모의 거래입니다.
+
+Step through a historical chart one day at a time and make simulated trades. The ticker and dates are revealed at the end. No orders are placed.
+
+- 관련 파일 · Explore — [`src/replay`](src/replay)
+- 로컬 실행 · Run locally — `npm install && npm run sample && npm run preview`
+
 ## 처음 설정 (한 번)
 
 1. **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 바꿉니다.
