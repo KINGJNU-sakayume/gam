@@ -1,33 +1,33 @@
 {
- "generatedAt": "2026-12-24T01:40:26+00:00",
+ "generatedAt": "2026-12-24T14:48:37+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
+   "rows": 2447,
    "asOf": "2026-12-24"
   },
   {
    "id": "IX:KOSDAQ",
    "ok": true,
    "source": "yahoo",
-   "rows": 2446,
+   "rows": 2447,
    "asOf": "2026-12-24"
   },
   {
    "id": "IX:SPX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   },
   {
    "id": "IX:NDX",
    "ok": true,
    "source": "yahoo",
-   "rows": 2512,
-   "asOf": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   },
   {
    "id": "FX:USDKRW",
@@ -68,65 +68,57 @@
    "id": "US:NVDA",
    "ok": true,
    "source": "yahoo",
-   "rows": 2511,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   },
   {
    "id": "US:META",
    "ok": true,
    "source": "yahoo",
-   "rows": 2511,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   },
   {
    "id": "US:TSLA",
    "ok": true,
    "source": "yahoo",
-   "rows": 2511,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   },
   {
    "id": "US:SPCX",
    "ok": true,
    "source": "yahoo",
-   "rows": 134,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 136,
+   "asOf": "2026-12-24"
   },
   {
    "id": "US:GOOGL",
    "ok": true,
    "source": "yahoo",
-   "rows": 2511,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   },
   {
    "id": "US:AMD",
    "ok": true,
    "source": "yahoo",
-   "rows": 2511,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   },
   {
    "id": "US:SPOT",
    "ok": true,
    "source": "yahoo",
-   "rows": 2194,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 2196,
+   "asOf": "2026-12-24"
   },
   {
    "id": "US:PANW",
    "ok": true,
    "source": "yahoo",
-   "rows": 2511,
-   "asOf": "2026-12-22",
-   "droppedTail": "2026-12-23"
+   "rows": 2513,
+   "asOf": "2026-12-24"
   }
  ]
 }
