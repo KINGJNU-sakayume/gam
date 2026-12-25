@@ -4,83 +4,83 @@
   "US": "2026-12-24",
   "FX": "2026-12-25"
  },
- "generatedAt": "2026-12-25T01:32:00+00:00",
+ "generatedAt": "2026-12-25T14:43:47+00:00",
  "sample": false,
  "cards": [
   {
    "id": "IX:KOSPI",
-   "date": "2026-12-23",
-   "close": 5223.4399,
-   "chg1d": 0.0097,
-   "chg5d": 0.0365,
-   "chg20d": 0.112,
+   "date": "2026-12-24",
+   "close": 5246.4302,
+   "chg1d": 0.0044,
+   "chg5d": 0.018,
+   "chg20d": 0.1136,
    "sma": {
-    "20": 5182.113,
-    "60": 5528.9222,
-    "120": 6180.4539
+    "20": 5208.874,
+    "60": 5501.8492,
+    "120": 6154.979
    },
-   "rsi14": 49.9,
-   "atrPct": 0.039,
-   "volRatio20": 0.93,
-   "from52wHigh": -0.4435,
-   "from52wLow": 0.3139,
+   "rsi14": 50.6,
+   "atrPct": 0.0371,
+   "volRatio20": 0.74,
+   "from52wHigh": -0.441,
+   "from52wLow": 0.3197,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
-    "upShare": 0.5667,
-    "median": 0.0485,
-    "p10": -0.1506,
-    "p90": 0.145
+    "upShare": 0.5,
+    "median": -0.0067,
+    "p10": -0.1698,
+    "p90": 0.1418
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.55,
+    "upShare": 0.5508,
     "median": 0.0071,
     "p10": -0.069,
-    "p90": 0.1069
+    "p90": 0.107
    },
    "flags": [],
-   "history": 2446,
+   "history": 2447,
    "kind": "index"
   },
   {
    "id": "IX:KOSDAQ",
-   "date": "2026-12-23",
-   "close": 740.53,
-   "chg1d": -0.005,
-   "chg5d": 0.0109,
-   "chg20d": 0.1382,
+   "date": "2026-12-24",
+   "close": 737.23,
+   "chg1d": -0.0045,
+   "chg5d": -0.0084,
+   "chg20d": 0.1243,
    "sma": {
-    "20": 728.868,
-    "60": 743.5257,
-    "120": 776.313
+    "20": 732.944,
+    "60": 741.6495,
+    "120": 774.712
    },
-   "rsi14": 53.5,
-   "atrPct": 0.0339,
-   "volRatio20": 0.94,
-   "from52wHigh": -0.3977,
-   "from52wLow": 0.1968,
+   "rsi14": 52.6,
+   "atrPct": 0.0331,
+   "volRatio20": 0.92,
+   "from52wHigh": -0.4003,
+   "from52wLow": 0.1915,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
     "upShare": 0.6,
-    "median": 0.0328,
-    "p10": -0.1324,
-    "p90": 0.2085
+    "median": 0.0231,
+    "p10": -0.1463,
+    "p90": 0.2255
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.5365,
+    "upShare": 0.5373,
     "median": 0.0052,
     "p10": -0.1012,
-    "p90": 0.0851
+    "p90": 0.0852
    },
    "flags": [],
-   "history": 2446,
+   "history": 2447,
    "kind": "index"
   },
   {
@@ -97,7 +97,7 @@
    },
    "rsi14": 57.1,
    "atrPct": 0.0159,
-   "volRatio20": 0.2,
+   "volRatio20": 0.37,
    "from52wHigh": -0.0527,
    "from52wLow": 0.1764,
    "pattern": {
@@ -135,7 +135,7 @@
    },
    "rsi14": 57.7,
    "atrPct": 0.0213,
-   "volRatio20": 0.65,
+   "volRatio20": 0.67,
    "from52wHigh": -0.0915,
    "from52wLow": 0.2173,
    "pattern": {
@@ -162,28 +162,28 @@
   {
    "id": "FX:USDKRW",
    "date": "2026-12-25",
-   "close": 1333.05,
-   "chg1d": -0.0024,
-   "chg5d": -0.0043,
-   "chg20d": -0.0078,
+   "close": 1342.14,
+   "chg1d": 0.0044,
+   "chg5d": 0.0025,
+   "chg20d": -0.001,
    "sma": {
-    "20": 1328.589,
-    "60": 1334.597,
-    "120": 1368.9368
+    "20": 1329.0435,
+    "60": 1334.7485,
+    "120": 1369.0126
    },
-   "rsi14": 49.9,
-   "atrPct": 0.0097,
+   "rsi14": 55.3,
+   "atrPct": 0.01,
    "volRatio20": null,
-   "from52wHigh": -0.1604,
-   "from52wLow": 0.0187,
+   "from52wHigh": -0.1547,
+   "from52wLow": 0.0257,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
     "upShare": 0.5667,
     "median": 0.0064,
-    "p10": -0.0401,
-    "p90": 0.0437
+    "p10": -0.0402,
+    "p90": 0.0392
    },
    "baseRate": {
     "horizon": 20,
@@ -193,9 +193,7 @@
     "p10": -0.0338,
     "p90": 0.0333
    },
-   "flags": [
-    "cross-sma60-down"
-   ],
+   "flags": [],
    "history": 2602,
    "kind": "index"
   },
@@ -353,29 +351,29 @@
   },
   {
    "id": "US:NVDA",
-   "date": "2026-12-23",
-   "close": 140.81,
-   "chg1d": 0.0436,
-   "chg5d": 0.1422,
-   "chg20d": -0.0923,
+   "date": "2026-12-24",
+   "close": 141.83,
+   "chg1d": 0.0072,
+   "chg5d": 0.0295,
+   "chg20d": -0.0485,
    "sma": {
-    "20": 137.9039,
-    "60": 179.1606,
-    "120": 196.8586
+    "20": 137.5423,
+    "60": 177.7241,
+    "120": 196.4039
    },
-   "rsi14": 46.7,
-   "atrPct": 0.0636,
-   "volRatio20": 0.7,
-   "from52wHigh": -0.4205,
-   "from52wLow": 0.1908,
+   "rsi14": 47.4,
+   "atrPct": 0.0605,
+   "volRatio20": 0.42,
+   "from52wHigh": -0.4163,
+   "from52wLow": 0.1994,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
-    "upShare": 0.5667,
-    "median": 0.025,
-    "p10": -0.304,
-    "p90": 0.2938
+    "upShare": 0.5,
+    "median": -0.0146,
+    "p10": -0.3427,
+    "p90": 0.442
    },
    "baseRate": {
     "horizon": 20,
@@ -386,267 +384,268 @@
     "p90": 0.23
    },
    "flags": [],
-   "history": 2512,
+   "history": 2513,
    "kind": "stock"
   },
   {
    "id": "US:META",
-   "date": "2026-12-23",
-   "close": 730.22,
-   "chg1d": -0.0025,
-   "chg5d": 0.0772,
-   "chg20d": 0.239,
+   "date": "2026-12-24",
+   "close": 736.89,
+   "chg1d": 0.0091,
+   "chg5d": 0.047,
+   "chg20d": 0.2092,
    "sma": {
-    "20": 665.4376,
-    "60": 662.4303,
-    "120": 642.6382
+    "20": 671.8109,
+    "60": 662.6347,
+    "120": 643.657
    },
-   "rsi14": 67.6,
-   "atrPct": 0.0326,
-   "volRatio20": 0.54,
-   "from52wHigh": -0.0629,
-   "from52wLow": 0.4071,
+   "rsi14": 68.7,
+   "atrPct": 0.0315,
+   "volRatio20": 0.36,
+   "from52wHigh": -0.0543,
+   "from52wLow": 0.4199,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
     "upShare": 0.6667,
-    "median": 0.0581,
-    "p10": -0.1049,
-    "p90": 0.3899
+    "median": 0.0459,
+    "p10": -0.0998,
+    "p90": 0.381
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.5651,
-    "median": 0.0241,
+    "upShare": 0.5659,
+    "median": 0.0243,
     "p10": -0.1356,
-    "p90": 0.1654
+    "p90": 0.1658
    },
    "flags": [],
-   "history": 2512,
+   "history": 2513,
    "kind": "stock"
   },
   {
    "id": "US:TSLA",
-   "date": "2026-12-23",
-   "close": 394.02,
-   "chg1d": 0.0047,
-   "chg5d": 0.0838,
-   "chg20d": 0.0243,
+   "date": "2026-12-24",
+   "close": 393.52,
+   "chg1d": -0.0013,
+   "chg5d": 0.0465,
+   "chg20d": 0.0352,
    "sma": {
-    "20": 384.83,
-    "60": 380.8293,
-    "120": 368.0018
+    "20": 385.499,
+    "60": 381.4745,
+    "120": 367.9236
    },
-   "rsi14": 55.5,
-   "atrPct": 0.0434,
-   "volRatio20": 0.59,
-   "from52wHigh": -0.1991,
-   "from52wLow": 0.325,
+   "rsi14": 55.3,
+   "atrPct": 0.0415,
+   "volRatio20": 0.4,
+   "from52wHigh": -0.1984,
+   "from52wLow": 0.3233,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
     "upShare": 0.5333,
-    "median": 0.0138,
-    "p10": -0.2408,
-    "p90": 0.3031
+    "median": 0.0224,
+    "p10": -0.2612,
+    "p90": 0.1949
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.4873,
-    "median": -0.0064,
+    "upShare": 0.4881,
+    "median": -0.0062,
     "p10": -0.1809,
     "p90": 0.2619
    },
    "flags": [],
-   "history": 2512,
+   "history": 2513,
    "kind": "stock"
   },
   {
    "id": "US:SPCX",
-   "date": "2026-12-23",
-   "close": 154.91,
-   "chg1d": 0.0303,
-   "chg5d": 0.0523,
-   "chg20d": 0.2313,
+   "date": "2026-12-24",
+   "close": 155.15,
+   "chg1d": 0.0015,
+   "chg5d": 0.018,
+   "chg20d": 0.2174,
    "sma": {
-    "20": 141.9605,
-    "60": 144.7938,
-    "120": 140.9611
+    "20": 143.346,
+    "60": 144.8653,
+    "120": 141.0084
    },
-   "rsi14": 62.0,
-   "atrPct": 0.0476,
-   "volRatio20": 0.98,
-   "from52wHigh": -0.3135,
-   "from52wLow": 0.4777,
+   "rsi14": 62.2,
+   "atrPct": 0.0452,
+   "volRatio20": 0.38,
+   "from52wHigh": -0.3124,
+   "from52wLow": 0.48,
    "pattern": null,
    "baseRate": {
     "horizon": 20,
-    "samples": 115,
-    "upShare": 0.513,
-    "median": 0.0085,
-    "p10": -0.2547,
-    "p90": 0.1866
+    "samples": 116,
+    "upShare": 0.5172,
+    "median": 0.0092,
+    "p10": -0.2536,
+    "p90": 0.1885
    },
    "flags": [],
-   "history": 135,
+   "history": 136,
    "kind": "stock"
   },
   {
    "id": "US:GOOGL",
-   "date": "2026-12-23",
-   "close": 289.42,
-   "chg1d": -0.0017,
-   "chg5d": 0.088,
-   "chg20d": 0.038,
+   "date": "2026-12-24",
+   "close": 292.91,
+   "chg1d": 0.0121,
+   "chg5d": 0.0464,
+   "chg20d": 0.0734,
    "sma": {
-    "20": 281.6559,
-    "60": 302.527,
-    "120": 324.2217
+    "20": 282.657,
+    "60": 301.6786,
+    "120": 323.6084
    },
-   "rsi14": 53.7,
-   "atrPct": 0.0324,
-   "volRatio20": 0.55,
-   "from52wHigh": -0.2903,
-   "from52wLow": 0.1175,
+   "rsi14": 56.0,
+   "atrPct": 0.0308,
+   "volRatio20": 0.37,
+   "from52wHigh": -0.2817,
+   "from52wLow": 0.1309,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
-    "upShare": 0.5333,
-    "median": 0.0141,
-    "p10": -0.091,
-    "p90": 0.1175
+    "upShare": 0.5,
+    "median": 0.0024,
+    "p10": -0.126,
+    "p90": 0.1686
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.5667,
-    "median": 0.012,
+    "upShare": 0.5675,
+    "median": 0.0121,
     "p10": -0.0958,
     "p90": 0.1258
    },
    "flags": [],
-   "history": 2512,
+   "history": 2513,
    "kind": "stock"
   },
   {
    "id": "US:AMD",
-   "date": "2026-12-23",
-   "close": 487.62,
-   "chg1d": 0.0252,
-   "chg5d": 0.073,
-   "chg20d": 0.1799,
+   "date": "2026-12-24",
+   "close": 481.1,
+   "chg1d": -0.0134,
+   "chg5d": -0.0514,
+   "chg20d": 0.1849,
    "sma": {
-    "20": 450.078,
-    "60": 509.6487,
-    "120": 510.6728
+    "20": 453.8315,
+    "60": 507.471,
+    "120": 510.3811
    },
-   "rsi14": 53.1,
-   "atrPct": 0.0718,
-   "volRatio20": 0.55,
-   "from52wHigh": -0.2595,
-   "from52wLow": 1.5907,
+   "rsi14": 52.0,
+   "atrPct": 0.0696,
+   "volRatio20": 0.34,
+   "from52wHigh": -0.2694,
+   "from52wLow": 1.5561,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
-    "upShare": 0.5333,
-    "median": 0.017,
-    "p10": -0.288,
-    "p90": 0.2624
+    "upShare": 0.4333,
+    "median": -0.108,
+    "p10": -0.3363,
+    "p90": 0.3567
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.5016,
-    "median": 0.0007,
+    "upShare": 0.5024,
+    "median": 0.0012,
     "p10": -0.1612,
     "p90": 0.2623
    },
    "flags": [],
-   "history": 2512,
+   "history": 2513,
    "kind": "stock"
   },
   {
    "id": "US:SPOT",
-   "date": "2026-12-23",
-   "close": 612.74,
-   "chg1d": -0.0097,
-   "chg5d": 0.0004,
-   "chg20d": 0.0217,
+   "date": "2026-12-24",
+   "close": 621.6,
+   "chg1d": 0.0145,
+   "chg5d": 0.0678,
+   "chg20d": 0.0083,
    "sma": {
-    "20": 622.617,
-    "60": 581.3898,
-    "120": 546.0884
+    "20": 622.874,
+    "60": 583.6268,
+    "120": 547.1522
    },
-   "rsi14": 50.7,
-   "atrPct": 0.0315,
-   "volRatio20": 0.5,
-   "from52wHigh": -0.0681,
-   "from52wLow": 0.5129,
+   "rsi14": 54.0,
+   "atrPct": 0.03,
+   "volRatio20": 0.26,
+   "from52wHigh": -0.0546,
+   "from52wLow": 0.5348,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
-    "upShare": 0.6333,
-    "median": 0.0277,
-    "p10": -0.0935,
-    "p90": 0.1369
+    "upShare": 0.5667,
+    "median": 0.0262,
+    "p10": -0.0904,
+    "p90": 0.1354
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
-    "upShare": 0.596,
+    "upShare": 0.5968,
     "median": 0.029,
-    "p10": -0.1319,
+    "p10": -0.1318,
     "p90": 0.1686
    },
    "flags": [],
-   "history": 2195,
+   "history": 2196,
    "kind": "stock"
   },
   {
    "id": "US:PANW",
-   "date": "2026-12-23",
-   "close": 496.6,
-   "chg1d": 0.0075,
-   "chg5d": 0.0908,
-   "chg20d": 0.4068,
+   "date": "2026-12-24",
+   "close": 500.95,
+   "chg1d": 0.0088,
+   "chg5d": 0.075,
+   "chg20d": 0.4066,
    "sma": {
-    "20": 443.9905,
-    "60": 390.1533,
-    "120": 372.7408
+    "20": 451.231,
+    "60": 391.8807,
+    "120": 374.1067
    },
-   "rsi14": 71.4,
-   "atrPct": 0.0468,
-   "volRatio20": 0.5,
-   "from52wHigh": -0.0137,
-   "from52wLow": 2.5581,
+   "rsi14": 72.2,
+   "atrPct": 0.0445,
+   "volRatio20": 0.34,
+   "from52wHigh": -0.0118,
+   "from52wLow": 2.5892,
    "pattern": {
     "window": 40,
     "horizon": 20,
     "matches": 30,
-    "upShare": 0.8,
-    "median": 0.172,
-    "p10": -0.0637,
-    "p90": 0.4353
+    "upShare": 0.8333,
+    "median": 0.1304,
+    "p10": -0.0198,
+    "p90": 0.6336
    },
    "baseRate": {
     "horizon": 20,
     "samples": 1260,
     "upShare": 0.5889,
-    "median": 0.023,
+    "median": 0.0231,
     "p10": -0.1174,
     "p90": 0.1796
    },
    "flags": [
+    "new-52w-high",
     "rsi-overbought"
    ],
-   "history": 2512,
+   "history": 2513,
    "kind": "stock"
   }
  ]
