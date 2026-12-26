@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:43:46+00:00",
+ "generatedAt": "2026-12-26T01:28:40+00:00",
  "results": [
   {
    "id": "IX:KOSPI",
@@ -33,8 +33,9 @@
    "id": "FX:USDKRW",
    "ok": true,
    "source": "yahoo",
-   "rows": 2602,
-   "asOf": "2026-12-25"
+   "rows": 2601,
+   "asOf": "2026-12-24",
+   "droppedTail": "2026-12-25"
   },
   {
    "id": "KR:005930",

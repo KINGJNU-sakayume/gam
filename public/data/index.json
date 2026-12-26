@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25T14:43:47+00:00",
+ "generatedAt": "2026-12-26T01:28:42+00:00",
  "sample": false,
  "asOf": {
   "KR": "2026-12-24",
   "US": "2026-12-24",
-  "FX": "2026-12-25"
+  "FX": "2026-12-24"
  },
  "entries": [
   {
@@ -55,7 +55,7 @@
    "market": null,
    "file": "prices/FX-USDKRW.json",
    "available": true,
-   "asOf": "2026-12-25"
+   "asOf": "2026-12-24"
   },
   {
    "id": "KR:005930",
